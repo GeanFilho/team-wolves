@@ -13,3 +13,9 @@ document.querySelectorAll('.c, .card').forEach(el => el.addEventListener('pointe
   el.style.setProperty('--x', e.clientX - r.left + 'px');
   el.style.setProperty('--y', e.clientY - r.top + 'px');
 }));
+
+// Celular em modo economia bloqueia autoplay e deixa o vídeo parado: força o play e tenta de novo no primeiro toque/rolagem.
+const vids = document.querySelectorAll('video');
+const playAll = () => vids.forEach(v => { v.muted = true; v.play().catch(() => {}); });
+playAll();
+['touchstart', 'scroll', 'pointerdown'].forEach(ev => addEventListener(ev, playAll, { once: true, passive: true }));

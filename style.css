@@ -206,7 +206,7 @@ a { color:inherit; }
 .pass .body { padding:22px 30px 26px; }
 .pass h4 { font:800 56px/0.9 'Barlow Condensed'; text-transform:uppercase; }
 .pass .sub { color:#AEB8C8; font-size:14px; margin-top:8px; }
-.pass .price { margin-top:26px; display:flex; align-items:baseline; gap:8px; font-family:'Barlow Condensed'; }
+.pass .price { margin-top:26px; display:flex; flex-wrap:wrap; align-items:baseline; gap:8px; font-family:'Barlow Condensed'; }
 .pass .price small { font-size:20px; color:var(--silver); font-weight:600; }
 .pass .price b { font-size:76px; font-weight:800; line-height:.9; }
 .pass .price span { font-size:16px; color:var(--mute); font-weight:600; text-transform:uppercase; }
